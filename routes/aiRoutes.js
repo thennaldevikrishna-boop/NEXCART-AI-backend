@@ -3,7 +3,7 @@ const express = require("express");
 const router = express.Router();
 
 const Product = require("../models/Product");
-const { generateAIResponse } = require("../services/aiService");
+const { generateAIResponse } = require("../Services/aiService");
 
 // NEXCART AI Smart Product Discovery
 router.post("/chat", async (req, res) => {
